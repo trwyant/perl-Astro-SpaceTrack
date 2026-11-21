@@ -374,6 +374,13 @@ my %catalogs = (	# Catalog names (and other info) for each source.
 	telesat		=> { name => 'Telesat' },
 	hulianwang	=> { name => 'Hulianwang' },
 	qianfan		=> { name => 'Qianfan' },
+	# The following is observed to work as of 2026-11-21, but is NOT
+	# on the CelesTrak Current Data page as of that date.
+	ast		=> {
+	    name => 'AST Space Mobile',
+	    note => 'Fetchable as of November 21 2026, but not on web page',
+	    ignore	=> 1,	# Ignore in xt/author/celestrak_datasets.t
+	},
     },
     celestrak_supplemental => {
 	# Removed 2024-12-27
