@@ -1,3 +1,8 @@
+0.184_01	2026-11-28	T. R. Wyant
+    Add CelesTrak catalog 'ast', fetchable but not on web page.
+
+    Add completion for 'celestrak' command.
+
 0.184		2026-10-08	T. R. Wyant
     Fix handling of configuration and build requirements in Makefile.PL.
 
